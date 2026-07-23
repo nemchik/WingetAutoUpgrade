@@ -1,1 +1,1 @@
-# winget-upgrade-all
+# WingetAutoUpgrade
